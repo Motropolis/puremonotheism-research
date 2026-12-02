@@ -1,0 +1,34 @@
+{
+ "question": "What does the Quran say about intercession?",
+ "roots": [
+  "sh-f-3"
+ ],
+ "translations": [
+  "pickthall",
+  "yusufali"
+ ],
+ "packet_verses": 26,
+ "attempts": [
+  {
+   "n": 1,
+   "mechanical": [],
+   "critical": [],
+   "warnings": [
+    {
+     "quote": "Lane records that the core verb shafa'a means 'he made it to be a pair' (authorities: S, Mgh, Msb, K, TA), and that the derived form shuffi'a means 'he was granted intercession.'",
+     "why": "The packet's lexicon entry for 'شَفَّعَ' (not 'shuffi'a'/تشفّع) gives the gloss 'I accepted his intercession; for him' with no authorities listed. The article attributes the gloss 'he was granted intercession' to the derived form and silently maps it to 'shuffi'a', while the packet actually lists that sense under 'تشفّع'. Minor misattribution within the lexicon entries, worth noting but not a clear outside-knowledge import."
+    },
+    {
+     "quote": "Al-Anbiyaa 21:28 ... explicitly attributes the act of interceding to some beings — presumably the angels mentioned in the preceding verses",
+     "why": "The article infers these beings are angels from 'preceding verses' not present in the packet. The packet only contains 21:28 itself; the identification with angels is drawn from outside the packet's evidence."
+    },
+    {
+     "quote": "The pattern that emerges from reading all 31 occurrences together",
+     "why": "The article claims to draw on all 31 occurrences, but the packet contains only about 25 distinct verse entries. The claim to have covered all 31 may overstate what the packet supplies, though the root count of 31 is confirmed by the packet."
+    }
+   ],
+   "checked_claims": 47,
+   "passed": true
+  }
+ ]
+}
