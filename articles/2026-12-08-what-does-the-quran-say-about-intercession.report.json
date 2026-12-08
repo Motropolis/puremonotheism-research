@@ -1,0 +1,42 @@
+{
+ "question": "What does the Quran say about intercession?",
+ "roots": [
+  "sh-f-3"
+ ],
+ "translations": [
+  "pickthall",
+  "yusufali"
+ ],
+ "packet_verses": 26,
+ "attempts": [
+  {
+   "n": 1,
+   "mechanical": [],
+   "critical": [],
+   "warnings": [
+    {
+     "quote": "The pairing of these two verses suggests deliberate repetition for emphasis.",
+     "why": "The packet shows 2:48 and 2:123 share a similar structure, but inferring 'deliberate repetition for emphasis' is an interpretive claim not supported by any packet item; it goes beyond what the evidence permits."
+    },
+    {
+     "quote": "The qualifier 'who could be listened to' (yuṭāʿ) is significant; it does not say no intercessor will exist, but that none for the wrongdoers will be obeyed.",
+     "why": "This Arabic grammatical interpretation of yuṭāʿ is presented with confidence, but the packet provides only translations, not morphological analysis of 40:18. The distinction drawn ('none will be obeyed' vs 'none will exist') is an exegetical inference unsupported by packet content."
+    },
+    {
+     "quote": "The structure in 53:26 is worth noting: permission is given 'for whom He pleases and [who] is acceptable to Him'. The intercession is not the intercessor's act of will; it is activated only when the object of intercession meets a condition of divine acceptance.",
+     "why": "The article confidently assigns 'whom He pleases and that he is acceptable' to the object of intercession rather than the intercessor. The packet translations are ambiguous on this referent, and this reading is presented as settled when it is genuinely uncertain."
+    },
+    {
+     "quote": "The rhetorical challenge — 'Would you inform Allah of what He does not know?' — implies that the alleged intercessors do not exist as such in God's knowledge; their intercessory role is a human fabrication.",
+     "why": "This interpretive inference (that the rhetorical question implies the intercessors 'do not exist as such in God's knowledge') goes beyond what the verse text in the packet states; the verse text itself only asks rhetorically whether they would inform God of something He does not know."
+    },
+    {
+     "quote": "Reading across all 30 relevant occurrences",
+     "why": "The packet lists 31 total occurrences for root sh-f-3, with one (89:3, shafʿ) explicitly excluded from the intercession discussion by the article itself, giving 30. However the article earlier states '31 times in the text' and the exclusion of 89:3 is treated as self-evident. The count of 30 'relevant' occurrences is derived by the author's own subtraction, not stated in the packet."
+    }
+   ],
+   "checked_claims": 47,
+   "passed": true
+  }
+ ]
+}
