@@ -1,0 +1,46 @@
+{
+ "question": "What does the Quran say about intercession?",
+ "roots": [
+  "sh-f-3"
+ ],
+ "translations": [
+  "pickthall",
+  "yusufali"
+ ],
+ "packet_verses": 26,
+ "attempts": [
+  {
+   "n": 1,
+   "mechanical": [],
+   "critical": [],
+   "warnings": [
+    {
+     "quote": "Lane records the basic meaning as making something a pair or even number, with the derived social meaning being to join oneself to another's cause — hence intercession as 'adding one's weight' to a petition.",
+     "why": "The packet's Lane entry for the root gives only brief glosses ('He made it to be a pair', 'I accepted his intercession'). The interpretive gloss 'adding one's weight to a petition' as the derived social meaning is an inference not directly supported by any Lane entry in the packet."
+    },
+    {
+     "quote": "Lane's lexicon records *shaffaʿa* as 'I accepted his intercession for him,' indicating the act requires a receiving party.",
+     "why": "The packet does list this gloss under 'shaffaʿa', but the inferential conclusion 'indicating the act requires a receiving party' is the article's own interpretive step, not stated in the lexicon entry."
+    },
+    {
+     "quote": "the phrasing *shafāʿat al-shāfiʿīn* (intercession of the intercessors) is notably absolute",
+     "why": "The article presents this as a confident interpretive characterization ('notably absolute'). The packet provides the verse and translations but no scholarly or lexical support for describing this particular phrasing as more absolute than other verses."
+    },
+    {
+     "quote": "The rhetorical question — 'Would you tell God something He does not know?' — is a pointed argument: a God who is omniscient cannot have His knowledge supplemented by an intercessor's advocacy.",
+     "why": "This theological reasoning is the article's own elaboration, not drawn from the packet. The packet provides the verse but no source supporting this specific interpretive argument."
+    },
+    {
+     "quote": "the antecedent in context is beings in the heavens",
+     "why": "The article asserts a specific antecedent for 21:28 ('beings in the heavens') as contextual fact, but the packet contains only the isolated verse and translations, not the surrounding context needed to confirm this claim."
+    },
+    {
+     "quote": "The double condition — permission granted to the intercessor *and* approval of the one interceded for — tightly constrains the whole transaction.",
+     "why": "This synthesis of two conditions from 20:109 into a single interpretive framework ('tightly constrains the whole transaction') is the article's own analytical conclusion, going beyond what the packet directly states."
+    }
+   ],
+   "checked_claims": 48,
+   "passed": true
+  }
+ ]
+}
