@@ -1,0 +1,34 @@
+{
+ "question": "What does the Quran say about intercession?",
+ "roots": [
+  "sh-f-3"
+ ],
+ "translations": [
+  "pickthall",
+  "yusufali"
+ ],
+ "packet_verses": 26,
+ "attempts": [
+  {
+   "n": 1,
+   "mechanical": [],
+   "critical": [],
+   "warnings": [
+    {
+     "quote": "Lane records several senses for the root sh-f-3: 'He made it to be a pair; he added one to it; to be a pair,' alongside the intercessory sense 'I accepted his intercession for him' and 'He was granted intercession.'",
+     "why": "The article synthesises and paraphrases the Lane entries in a way that is broadly faithful, but the specific gloss 'He added one to it; to be a pair' is a reconstruction not literally present in the packet's headword glosses. Minor risk of presenting invented Lane wording as a direct quotation."
+    },
+    {
+     "quote": "None shall have the power of intercession, but such a one as has received permission from Most Gracious (Maryam 19:87)",
+     "why": "The article attributes this reading of 19:87 to Yusuf Ali, but the packet's Yusuf Ali translation reads 'None shall have the power of intercession, but such a one as has received permission from Most Gracious.' That matches. However, the article's parenthetical explanation immediately after ('where the Arabic indicates the Merciful has taken a covenant (*'ahd*) with that person') interprets the Arabic against the translation provided—the packet's translations say 'made a covenant with his Lord' (Pickthall) / 'received permission from Most Gracious' (Yusuf Ali). The article treats these as equivalents and draws a specific 'ahd reading; this is an interpretation beyond what either translation plainly states for that verse."
+    },
+    {
+     "quote": "The packet records 31 total occurrences distributed as: shafā'a (noun, intercession) 13 times; shafī' (intercessor) 10 times; yashfa'u (he intercedes, verb) 5 times; shāfi' (one who intercedes) 2 times; shaf' (the even/pair) 1 time.",
+     "why": "The counts (13+10+5+2+1=31) match the packet exactly. No critical issue, but the article presents this breakdown as fully exhaustive without noting the packet may not list every form; this is a minor overconfidence warning rather than a sourcing failure."
+    }
+   ],
+   "checked_claims": 47,
+   "passed": true
+  }
+ ]
+}
