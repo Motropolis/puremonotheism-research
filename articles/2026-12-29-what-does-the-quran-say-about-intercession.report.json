@@ -1,0 +1,72 @@
+{
+ "question": "What does the Quran say about intercession?",
+ "roots": [
+  "sh-f-3"
+ ],
+ "translations": [
+  "pickthall",
+  "yusufali"
+ ],
+ "packet_verses": 26,
+ "attempts": [
+  {
+   "n": 1,
+   "mechanical": [],
+   "critical": [
+    {
+     "quote": "Lane records *shaffaʿa* with the sense \"I accepted his intercession for him,\" and *istaushfaʿtu* as \"I asked him to make intercession for me to such a one.\"",
+     "why": "The article uses the form *istaushfaʿtu* (a Form X verb), but the lexicon entry in the packet gives the headword as اِسْتَشْفَعْتُهُ (istaushfaʿtuhu), not *istaushfaʿtu*. More critically, the article's paraphrase of the gloss is reasonably close, but the form cited (*istaushfaʿtu*) differs from the packet headword and cannot be verified as a packet-supported form."
+    },
+    {
+     "quote": "The evidence packet covers all 31 occurrences of root *sh-f-ʿ* across the text.",
+     "why": "The packet states total_occurrences is 31 for root sh-f-3, but the article asserts this equals 'all 31 occurrences across the text' — i.e., claims the packet is exhaustive of Quranic occurrences. The packet does not state it is exhaustive; that claim about total Quranic occurrences is outside-knowledge being smuggled in."
+    },
+    {
+     "quote": "Al-Muddaththir 74:48: 'The mediation of no mediators will avail them then' — the pronoun *them* refers to a specific group identified in the surrounding context (those who did not pray, did not feed the poor, and so forth).",
+     "why": "The description of the surrounding context — 'those who did not pray, did not feed the poor, and so forth' — is not in the evidence packet. The packet provides only the single verse 74:48. The article is importing outside knowledge of the surrounding verses to characterise the referent of 'them.'"
+    }
+   ],
+   "warnings": [
+    {
+     "quote": "Lane records that the core of *sh-f-ʿ* is making something a pair — joining one thing to another — from which the derivative meaning of intercession (joining one's voice to another's cause) follows.",
+     "why": "The lexicon entry in the packet gives a gloss for شَفَعَهُ as 'He made it to be a; he made it; to be a' — a fragmentary gloss that does not clearly state 'joining one thing to another.' The article elaborates this into a confident etymological claim that goes beyond what the packet's truncated gloss actually says."
+    },
+    {
+     "quote": "Whether they describe the same group, overlapping groups, or entirely separate qualifications cannot be settled from these verses alone without additional context the packet does not supply.",
+     "why": "This is appropriately hedged, so not a violation, but the article elsewhere presents the two-condition structure (permission + acceptance) as firmly established across multiple verses while this hedging is inconsistently applied."
+    },
+    {
+     "quote": "Ash-Shu'araa 26:100 quotes the condemned in their own words: 'Now we have no intercessors' — presented as their lament, not a neutral description.",
+     "why": "The article states this is a quotation of 'the condemned,' drawing on surrounding narrative context not present in the packet, which provides only the single verse. This characterisation of the speakers imports knowledge beyond the packet."
+    }
+   ],
+   "checked_claims": 47,
+   "passed": false
+  },
+  {
+   "n": 2,
+   "mechanical": [],
+   "critical": [],
+   "warnings": [
+    {
+     "quote": "Lane records that the base verb shafiʿahu (شَفَعَهُ) means \"he made it a pair,\" with the form shaffaʿa glossed as \"I accepted his intercession,\" and istaṣhfaʿtuhu ilā fulānin as \"I asked him to make intercession for me to such a one\"",
+     "why": "The article uses 'istaṣhfaʿtuhu' but the packet headword is 'اِسْتَشْفَعْتُهُ'. More importantly, the article renders the Lane gloss as settling or summarising root meaning in a way that goes slightly beyond what the truncated packet entries actually confirm, though the glosses are broadly consistent with the packet text."
+    },
+    {
+     "quote": "The noun forms in the packet are shafāʿa (intercession, 13 occurrences), shafīʿ (intercessor, 10 occurrences), yashfaʿu (he intercedes, 5 occurrences), shāfiʿ (one who intercedes, 2 occurrences), and shafʿ (the even/pair, 1 occurrence).",
+     "why": "These counts are drawn directly from the packet and appear accurate, but the article presents them as a complete accounting of all 31 occurrences. The packet total is 31 (13+10+5+2+1=31), so this is consistent; no critical issue, but worth noting the article implicitly treats the packet as exhaustive."
+    },
+    {
+     "quote": "The implied answer is: no one intercedes without God's leave. But the question form presupposes that some do intercede — with that leave.",
+     "why": "This is a confident interpretive claim about what a rhetorical question 'presupposes.' The packet shows genuine ambiguity; the question could equally be read as a pure denial. Presented as a settled reading where the packet only shows ambiguity."
+    },
+    {
+     "quote": "Ghāfir 40:18's phrase 'no intercessor who will be heard' supports this: it distinguishes a failed act of intercession from a successful one — implying the category of a successful, heard intercession does exist.",
+     "why": "This logical inference (a negative implies a positive category exists) is an interpretive move not supported by any packet item; it is the article's own reasoning presented as if derived from the text."
+    }
+   ],
+   "checked_claims": 47,
+   "passed": true
+  }
+ ]
+}
